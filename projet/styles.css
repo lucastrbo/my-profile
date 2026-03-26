@@ -1,0 +1,143 @@
+
+ {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+
+.sidebar {
+    width: 260px;
+    background: #1e1e2f;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 20px;
+    min-height: 100vh;
+    position: sticky;
+    top: 0;
+}
+
+.profile-header img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+.profile-header h2 {
+    font-weight: 500;
+}
+
+.profile-header p {
+    font-weight: 300;
+    opacity: 0.7;
+}
+
+
+.menu ul {
+    list-style: none;
+    margin-top: 30px;
+    margin-right: 50px;
+    text-align: center;
+
+}
+
+.menu li {
+    padding: 12px;
+    text-align: center;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.menu li:hover {
+    background: #2c2c45;
+}
+
+
+.main-content {
+    flex: 1;
+    padding: 40px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    height: 100vh;
+    overflow-y: auto;
+
+     scroll-behavior: smooth;
+}
+
+
+.card {
+    background: white;
+    padding: 50px;
+    border-radius: 5px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.card h1 {
+    margin-bottom: 10px;
+    font-size: 30px;
+    color: ;
+}
+
+.contact-list {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+
+.contact-list :hover {
+    color: #4a6cf7;
+    transform: scale(1.2);
+}
+
+    list-style: none;
+    margin-top: 20px;
+    padding: 0;
+}
+
+
+@media (max-width: 1024px) {
+    .main-content {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .menu ul {
+        display: flex;
+        justify-content: space-around;
+    }
+
+    .menu li {
+        padding: 10px;
+        font-size: 14px;
+    }
+}
